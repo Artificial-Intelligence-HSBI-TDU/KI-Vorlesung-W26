@@ -61,8 +61,8 @@ Alle Sitzungen online per Zoom (**Zugangsdaten siehe [ILIAS](https://www.hsbi.de
 |  | 16.11. | Regression | [Lineare Regression und Gradientenabstieg](lecture/nn/nn02-linear-regression.md) \| [Logistische Regression](lecture/nn/nn03-logistic-regression.md) | [Regression](homework/sheet-nn-regression.md) |
 |  | 23.11. | MLP | [Multilayer Perceptron (MLP)](lecture/nn/nn05-mlp.md) \| [Backpropagation](lecture/nn/nn06-backprop.md) | [MLP](homework/sheet-nn-mlp.md) |
 | Dezember | 30.11. | Train&Test | [Overfitting und Regularisierung](lecture/nn/nn04-overfitting.md) \| [Training & Testing](lecture/nn/nn07-training-testing.md) \| [Performanzanalyse](lecture/nn/nn08-testing.md) | [Backpropagation](homework/sheet-nn-backprop.md) |
-|  | 07.12. | RNN | [RNN](lecture/nn/nn11-rnn.md) | \- |
-|  | 14.12. | Transformer | [Transformer](lecture/nn/nn12-transformer.md) | \- |
+|  | 07.12. | RNN | [RNN](lecture/nn/nn09-rnn.md) | \- |
+|  | 14.12. | Transformer | [Transformer](lecture/nn/nn10-transformer.md) | \- |
 |  | *21.12.* | \- | ***Weihnachtspause*** | \- |
 |  | *28.12.* | \- | ***Weihnachtspause*** | \- |
 | Januar | 04.01. | CSP | [Einführung Constraints](lecture/csp/csp1-intro.md) \| [Lösen von diskreten CSP](lecture/csp/csp2-backtrackingsearch.md) \| [CSP und Heuristiken](lecture/csp/csp3-heuristics.md) \| [Kantenkonsistenz und AC-3](lecture/csp/csp4-ac3.md) \| [Min-Conflicts Heuristik](lecture/csp/csp5-minconflicts.md) | [CSP](homework/sheet-csp.md) |
@@ -125,4 +125,4 @@ Unless otherwise noted, this work is licensed under CC BY-SA 4.0.
 
 -   ["künstliche intelligenz"](https://pixabay.com/de/illustrations/k%c3%bcnstliche-intelligenz-netzwerk-3706562/) by [Gerd Altmann (geralt)](https://pixabay.com/de/users/geralt-9301/) on Pixabay.com ([Pixabay License](https://pixabay.com/de/service/license/))
 
-<blockquote><p><sup><sub><strong>Last modified:</strong> e7cff7c 2026-10-16 orga hsbi: clarify klausur vs studienleistung<br></sub></sup></p></blockquote>
+<blockquote><p><sup><sub><strong>Last modified:</strong> 4508658 2026-12-07 RNN ��bungsblatt und erste Notizen (#534)<br></sub></sup></p></blockquote>

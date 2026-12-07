@@ -107,8 +107,8 @@ Durchführung der Vorlesung als *Flipped Classroom*: Sitzungen per Zoom, Übunge
 | 16.11. | Regression | [Lineare Regression und Gradientenabstieg](#id-52f9015d59d2dde3e4f18acb1be26aa3c10759ab) \| [Logistische Regression](#id-c320456aa6e007de53f56d63d12b19d7351a2f77) | [Blatt: Regression](#id-715e7fb7bfa3ef282899962cfa93c2f3da8c95bc) |
 | 23.11. | MLP | [Multilayer Perceptron (MLP)](#id-94eb0e9e9c19bba8118b63b08886a14024a2acf3) \| [Backpropagation](#id-f08c9adef34314d8e7af05e5874f87e61cfd93a9) | [Blatt: MLP](#id-cba17b43f628a8fbf19e217d186183ebcd63bad5) |
 | 30.11. | Train&Test | [Overfitting und Regularisierung](#id-ff282a3dce4dd000d38f923a472a928c94b93436) \| [Training & Testing](#id-59d01c7aa50822d6f5b2f5f0413bf60ad710fcdf) \| [Performanzanalyse](#id-754af026d5303aa4a872ce1693668530aefee309) | [Blatt: Backpropagation](#id-670c545ed4052dcfd1d123a2ba8b68b3154acccc) |
-| 07.12. | RNN | [RNN](#id-b7c0eaa966d621b48f4aad030987c3ad044a068e) | [Blatt: TODO](.) |
-| 14.12. | Transformer | [Transformer](#id-b6039456bfad164cdf98bf9de67b222fea5701d1) | \- |
+| 07.12. | RNN | [RNN](#id-70050c3d184b384aae6f3c8085f3c7db6c3fef28) | [Blatt: RNN](#id-3593e5111f6dd1547cdd7087484cbf1bb38d8f55) |
+| 14.12. | Transformer | [Transformer](#id-9caea0bed7793b1af51463c2a22f3bc6444cb994) | \- |
 | 21.12. | Zusammenfassung | **Google Meet:** Rückblick | \- |
 | 28.12. | PV | **Google Meet:** [Prüfungsvorbereitung TDU](#id-a9a587e6c5156b582e9029de040daaab2e66903b) |  |
 
@@ -191,8 +191,8 @@ Alle Sitzungen online per Zoom (**Zugangsdaten siehe [ILIAS](https://www.hsbi.de
 |  | 16.11. | Regression | [Lineare Regression und Gradientenabstieg](#id-52f9015d59d2dde3e4f18acb1be26aa3c10759ab) \| [Logistische Regression](#id-c320456aa6e007de53f56d63d12b19d7351a2f77) | [Regression](#id-715e7fb7bfa3ef282899962cfa93c2f3da8c95bc) |
 |  | 23.11. | MLP | [Multilayer Perceptron (MLP)](#id-94eb0e9e9c19bba8118b63b08886a14024a2acf3) \| [Backpropagation](#id-f08c9adef34314d8e7af05e5874f87e61cfd93a9) | [MLP](#id-cba17b43f628a8fbf19e217d186183ebcd63bad5) |
 | Dezember | 30.11. | Train&Test | [Overfitting und Regularisierung](#id-ff282a3dce4dd000d38f923a472a928c94b93436) \| [Training & Testing](#id-59d01c7aa50822d6f5b2f5f0413bf60ad710fcdf) \| [Performanzanalyse](#id-754af026d5303aa4a872ce1693668530aefee309) | [Backpropagation](#id-670c545ed4052dcfd1d123a2ba8b68b3154acccc) |
-|  | 07.12. | RNN | [RNN](#id-b7c0eaa966d621b48f4aad030987c3ad044a068e) | \- |
-|  | 14.12. | Transformer | [Transformer](#id-b6039456bfad164cdf98bf9de67b222fea5701d1) | \- |
+|  | 07.12. | RNN | [RNN](#id-70050c3d184b384aae6f3c8085f3c7db6c3fef28) | \- |
+|  | 14.12. | Transformer | [Transformer](#id-9caea0bed7793b1af51463c2a22f3bc6444cb994) | \- |
 |  | *21.12.* | \- | ***Weihnachtspause*** | \- |
 |  | *28.12.* | \- | ***Weihnachtspause*** | \- |
 | Januar | 04.01. | CSP | [Einführung Constraints](#id-84f051404cae6b3a63ddc230ad80cb495047845f) \| [Lösen von diskreten CSP](#id-3b6247c92b0af037c1f0c4837facaaa1b25420c3) \| [CSP und Heuristiken](#id-aef0213ac4bbd41501955f0ec950c44d1756a5cf) \| [Kantenkonsistenz und AC-3](#id-a9b47eac39d203917d2689bbfad8003315b2990c) \| [Min-Conflicts Heuristik](#id-9d0480f68cb0e1adb81cdc4b9b357168511b77d5) | [CSP](#id-97b1dd75d6bb5e4678ebee3df7fe5a521e52d6e2) |
@@ -7034,58 +7034,83 @@ $$\mathbf{w} \leftarrow \mathbf{w} + \alpha (y - \hat{y}) \mathbf{x}$$
 >
 > </details>
 
-<a id="id-b7c0eaa966d621b48f4aad030987c3ad044a068e"></a>
+<a id="id-70050c3d184b384aae6f3c8085f3c7db6c3fef28"></a>
 
-#### NN11: RNN
-
-> [!TIP]
->
-> <details open>
-> <summary><strong>🎦 Videos</strong></summary>
->
-> -   [NN11.1 - TODO](https://youtu.be/TODO)
-> -   [NN11.2 - TODO](https://youtu.be/TODO)
->
-> </details>
+#### NN09: RNN
 
 > [!TIP]
 >
 > <details open>
 > <summary><strong>🖇 Weitere Unterlagen</strong></summary>
 >
-> -   [NN11-CNN.pdf](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/blob/master/lecture/nn/files/NN11-RNN.pdf)
+> -   [NN09-RNN.pdf](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/blob/master/lecture/nn/files/NN09-RNN.pdf)
 >
 > </details>
 
 ##### Kurze Übersicht
 
-###### TODO
+**Rekurrente neuronale Netze (RNNs)** verarbeiten sequenzielle Daten, z. B. Zeitreihen, Texte, Audio- und Videodaten.
 
-TODO
+Eine Sequenz besteht aus einer **Folge von Elementen** $\mathbf{x}_{(1)}, \mathbf{x}_{(2)}, \dots, \mathbf{x}_{(T)}$, wobei $T$ die Länge der Sequenz ist. Die Elemente sind je nach Anwendung entweder Skalare (ein Merkmal pro Zeitschritt), Vektoren (mehrere Merkmale pro Zeitschritt) oder allgemein Tensoren (z.B. einzelne Bilder eines Videos).
+
+###### Rekurrente Zellen
+
+Eine **rekurrente Zelle** verarbeitet die Elemente einer Sequenz nacheinander, in jedem Zeitschritt $t$ genau ein Element $\mathbf{x}_{(t)}$. Sie gleicht einer Zelle eines Feedforward-Netzes (FFNN) mit einem zusätzlichen Eingang: Im Zeitschritt $t$ verarbeitet sie neben der Eingabe $\mathbf{x}_{(t)}$ auch ihre eigene Ausgabe $\mathbf{y}_{(t-1)}$ aus dem vorherigen Zeitschritt. Daraus berechnet sie die Ausgabe $\mathbf{y}_{(t)}$. Dieser wird wiederum im Zeitschritt $t+1$ als Eingabe verwendet.
+
+Die folgende Abbildung illustriert eine **einfache RNN-Zelle** mit einer skalaren Eingabe $x_{(t)}$ im Zeitschritt $t$. Ihre skalare Ausgabe ist
+
+$$y_{(t)} = g\left(w_x \, x_{(t)} + w_y \, y_{(t-1)} + b\right),$$
+
+wobei $g$ die Aktivierungsfunktion, $w_x$ und $w_y$ die Gewichte und $b$ der Bias sind.
+
+<p align="center"><img src="https://raw.githubusercontent.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/_w26/lecture/nn/images/rnn_cell.png" width="65%" /></p>
+
+###### Rekurrente Schichten
+
+Schaltet man mehrere rekurrente Zellen parallel nebeneinander, erhält man eine rekurrente Schicht, die jeden Zeitschritt mit mehreren Neuronen gleichzeitig verarbeitet. Stapelt man mehrere solcher Schichten übereinander, sodass die Ausgabesequenz einer Schicht zur Eingabesequenz der nächsten wird, entsteht ein tiefes rekurrentes Netz.
+
+Die folgende Abbildung illustriert eine **rekurrente Schicht** mit 3 rekurrenten Zellen, die einen dreidimensionalen Eingabevektor $\mathbf{x}_{(t)}$ verarbeitet. Daraus berechnet sie die dreidimensionale Ausgabe
+
+$$y_{(t)} = g\left(W_x \cdot \mathbf{x}_{(t)} + W_y \, \mathbf{y}_{(t-1)} + \mathbf{b} \right),$$
+
+wobei $g$ die Aktivierungsfunktion, $W_x$ und $W_y$ die Gewichtsmatrizen und $\mathbf{b}$ der Biasvektor sind.
+
+<p align="center"><img src="https://raw.githubusercontent.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/_w26/lecture/nn/images/rnn_layer.png" width="65%" /></p>
+
+**Hinweis:** Die Zellen der rekurrenten Schicht sind vollständig mit den Zellen der Eingabe $\mathbf{x}_{(t)}$, den Zellen der Ausgabe $\mathbf{y}_{(t-1)}$ und dem konstanten Eingang $1$ verbunden. Die Gewichtsmatrizen $W_x$ und $W_y$ haben hier jeweils die Form $3 \times 3$, und der Biasvektor $\mathbf{b}$ die Form $3 \times 1$. Aus Gründen der Übersichtlichkeit steht jeweils eine einzelne Kante stellvertretend für alle Verbindungen der jeweiligen Matrix.
+
+> [!TIP]
+>
+> <details open>
+> <summary><strong>📖 Zum Nachlesen</strong></summary>
+>
+> -   ([Geron 2023](#ref-Geron2023)): Kapitel 15
+>
+> </details>
 
 > [!NOTE]
 >
 > <details >
 > <summary><strong>✅ Lernziele</strong></summary>
 >
-> -   k2: TODO
-> -   k2: TODO
-> -   k3: TODO
-> -   k3: TODO
+> -   k2: Beschreibe die Funktionsweise einer RNN-Zelle
+> -   k2: Stelle eine RNN-Zelle graphisch dar
+> -   k2: Stelle ein RNN-Modell graphisch dar (entlang der Zeitachse aufgerollt)
+> -   k3: Berechne die Anzahl der Parameter einer einfachen RNN-Schicht
 >
 > </details>
 
-<a id="id-b6039456bfad164cdf98bf9de67b222fea5701d1"></a>
+<a id="id-9caea0bed7793b1af51463c2a22f3bc6444cb994"></a>
 
-#### NN12: Transformer
+#### NN10: Transformer
 
 > [!TIP]
 >
 > <details open>
 > <summary><strong>🎦 Videos</strong></summary>
 >
-> -   [NN12.1 - TODO](https://youtu.be/TODO)
-> -   [NN12.2 - TODO](https://youtu.be/TODO)
+> -   [NN10.1 - TODO](https://youtu.be/TODO)
+> -   [NN10.2 - TODO](https://youtu.be/TODO)
 >
 > </details>
 
@@ -7094,7 +7119,7 @@ TODO
 > <details open>
 > <summary><strong>🖇 Weitere Unterlagen</strong></summary>
 >
-> -   [NN12-CNN.pdf](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/blob/master/lecture/nn/files/NN12-Transformer.pdf)
+> -   [NN10-Transformer.pdf](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/blob/master/lecture/nn/files/NN10-Transformer.pdf)
 >
 > </details>
 
@@ -7652,6 +7677,62 @@ Falls der Trainingsfehler nach einigen tausend Epochen nicht gegen einen Wert na
 
 *Thema*: Verständnis MLP und Backpropagation, Gefühl für nötige Größe des Netzes
 
+<a id="id-3593e5111f6dd1547cdd7087484cbf1bb38d8f55"></a>
+
+### Übungsblatt: Rekurrente Neuronale Netzwerke
+
+#### NN.RNNs.01
+
+Ordnen Sie jedem der folgenden Anwendungsbeispiele die passende RNN-Architektur zu und begründen Sie kurz Ihre Wahl. Was ist die Eingabe, was die Ausgabe?.
+
+**RNN-Architekturen**:
+
+-   Sequence-to-Vector (many-to-one)
+-   Vector-to-Sequence (one-to-many)
+-   Sequence-to-Sequence, synchron (many-to-many, gleiche Länge)
+-   Sequence-to-Sequence, Encoder-Decoder (many-to-many, unterschiedliche Länge)
+
+**Anwendungsbeispiele**:
+
+1.  Sentimentanalyse: Eine Filmkritik soll als positiv oder negativ klassifiziert werden.
+2.  Bildbeschriftung: Zu einem Bild soll ein beschreibender Satz erzeugt werden.
+3.  Part-of-Speech-Tagging: Jedes Wort eines Satzes soll eine Wortart (Nomen, Verb, ...) erhalten.
+4.  Maschinelle Übersetzung: Ein deutscher Satz wird in einen türkischen Satz übersetzt.
+5.  Aktienkurs: Aus den Schlusskursen der letzten 30 Tage wird der Kurs des nächsten Tages vorhergesagt.
+6.  Musikgenerierung: Ausgehend von einem Startton bzw. einem Genre-Vektor wird eine Melodie komponiert.
+7.  Spracherkennung: Ein Audiosignal soll in Text umgewandelt werden.
+8.  Videoklassifikation: Ein Video soll einer Kategorie zugeordnet werden (z. B. "Fußball", "Kochen").
+9.  Frage-Antwort-System bzw. Chatbot: Auf eine Nutzerfrage wird eine Antwort formuliert.
+10. Erkennung benannter Entitäten (Named Entity Recognition): Für jedes Wort eines Textes wird bestimmt, ob es zu einer Person, einem Ort oder einer Organisation gehört.
+11. Anomalieerkennung bei Sensordaten: Ein Sensorverlauf wird als "normal" oder "auffällig" klassifiziert.
+12. Zeitreihen-Vorhersage: Aus der Temperatur der letzten 7 Tage soll die Temperatur der nächsten 3 Tage vorhergesagt werden.
+
+#### NN.RNNs.02
+
+Warum ist für Beispiel 4 in der obigen Aufgabe eine einfache synchrone many-to-many-Struktur nicht geeignet?
+
+#### NN.RNNs.03
+
+Sie wollen ein tiefes Sequence-to-Sequence-RNN bauen. Für welche RNN-Schichten sollte `return_sequences=True` gesetzt werden? Wie ist es bei Sequence-to-Vector-RNNs? ([Geron 2023](#ref-Geron2023))
+
+#### NN.RNNs.04: Coding-Challenge 1
+
+Trainieren Sie ein Klassifikationsmodell (RNN) für den SketchRNN-Datensatz, der als TensorFlow-Datasets zur Verfügung steht. ([Geron 2023](#ref-Geron2023))
+
+*Tip*: Für Lösungshinweise siehe [zugehöriges Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb) in der [Github-Repo zum Buch](https://github.com/ageron/handson-ml3/tree/main).
+
+#### NN.RNNs.04: Coding-Challenge 2
+
+Laden Sie das Bach Chorales Dataset (https://homl.info/bach) herunter und entpacken Sie es. Es besteht aus 382 Chorälen, die Johann Sebastian Bach komponiert hat. Jeder Choral ist 100 bis 640 Zeitschritte lang, und jeder Zeitschritt besteht aus vier Ganzzahlen, die jeweils einem Notenindex auf einem Klavier entsprechen (ausgenommen Wert 0, der bedeutet, dass keine Note gespielt wird).
+
+Trainieren Sie ein RNN, das den nächsten Zeitschritt (vier Noten) vorhersagen kann, wenn es eine Sequenz von Zeitschritten für einen Choral erhält.
+
+Verwenden Sie dieses Modell, um Bach-ähnliche Musik zu erzeugen - jeweils eine Note nach der anderen: Sie können dazu dem Modell den Anfang eines Chorals mitgeben und es bitten, den nächsten Zeitschritt vorherzusagen, diesen dann an die Eingabesequenz anhängen, das Model nach der nächsten Note fragen und so weiter.
+
+Schauen Sie sich auch Googles Coconet-Modell (https://homl.info/coconet) an, das für ein kleines Google-Doodle über Bach verwendet wurde. ([Geron 2023](#ref-Geron2023))
+
+*Tip*: Für Lösungshinweise siehe [zugehöriges Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb) in der [Github-Repo zum Buch](https://github.com/ageron/handson-ml3/tree/main).
+
 <a id="id-d033e22ae348aeb5660fc2140aec35850c4da997"></a>
 
 ## Organisatorisches
@@ -7976,17 +8057,17 @@ Unless otherwise noted, this work is licensed under CC BY-SA 4.0.
 
 **Exceptions:**
 
--   [AvB - RoboCup 2013 - Eindhoven](https://www.flickr.com/photos/80267257@N05/10151827605) by [RoboCup2013](https://www.flickr.com/photos/80267257@N05) on Flickr.com ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/?ref=ccsearch&atype=rich))
--   [MapGermanyGraph.svg](https://commons.wikimedia.org/wiki/File:MapGermanyGraph.svg) by [Regnaron](https://de.wikipedia.org/wiki/Benutzer:Regnaron) and [Jahobr](https://commons.wikimedia.org/wiki/User:Jahobr) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
--   [Photo Evolution](https://unsplash.com/photos/aWDgqexSxA0) by [Johannes Plenio](https://unsplash.com/@jplenio) on Unsplash.com ([Unsplash License](https://unsplash.com/license))
 -   [Backgammon lg.png](https://commons.wikimedia.org/wiki/File:Backgammon_lg.png) by [Ptkfgs](https://commons.wikimedia.org/wiki/User:Ptkfgs) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
--   ["Kognition"](https://de.wikipedia.org/wiki/Kognition) by [Arbraxan](https://de.wikipedia.org/wiki/User:Arbraxan) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Kognition?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
 -   ["Exp e.svg"](https://commons.wikimedia.org/wiki/File:Exp_e.svg) by Marcel Marnitz, reworked by [Georg-Johann](https://commons.wikimedia.org/wiki/User:Georg-Johann) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/Public_domain))
--   ["Intelligenz"](https://de.wikipedia.org/wiki/Intelligenz) by [Cumtempore](https://de.wikipedia.org/wiki/Benutzer:Cumtempore) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Intelligenz?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
+-   [AvB - RoboCup 2013 - Eindhoven](https://www.flickr.com/photos/80267257@N05/10151827605) by [RoboCup2013](https://www.flickr.com/photos/80267257@N05) on Flickr.com ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/?ref=ccsearch&atype=rich))
 -   ["künstliche intelligenz"](https://pixabay.com/de/illustrations/k%c3%bcnstliche-intelligenz-netzwerk-3706562/) by [Gerd Altmann (geralt)](https://pixabay.com/de/users/geralt-9301/) on Pixabay.com ([Pixabay License](https://pixabay.com/de/service/license/))
 -   [Turing Test version 3.png](https://commons.wikimedia.org/wiki/File:Turing_Test_version_3.png) by [Bilby](https://commons.wikimedia.org/wiki/User:Bilby) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
+-   ["Kognition"](https://de.wikipedia.org/wiki/Kognition) by [Arbraxan](https://de.wikipedia.org/wiki/User:Arbraxan) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Kognition?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
+-   [Photo Evolution](https://unsplash.com/photos/aWDgqexSxA0) by [Johannes Plenio](https://unsplash.com/@jplenio) on Unsplash.com ([Unsplash License](https://unsplash.com/license))
+-   [MapGermanyGraph.svg](https://commons.wikimedia.org/wiki/File:MapGermanyGraph.svg) by [Regnaron](https://de.wikipedia.org/wiki/Benutzer:Regnaron) and [Jahobr](https://commons.wikimedia.org/wiki/User:Jahobr) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
+-   ["Intelligenz"](https://de.wikipedia.org/wiki/Intelligenz) by [Cumtempore](https://de.wikipedia.org/wiki/Benutzer:Cumtempore) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Intelligenz?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
 
-<blockquote><p><sup><sub><strong>Last modified:</strong> cc95ca5 2026-11-18 update regression notebooks (#533)<br></sub></sup></p></blockquote>
+<blockquote><p><sup><sub><strong>Last modified:</strong> 7736cbc 2026-12-07 rnn: fix latex umlaut issue (homework)<br></sub></sup></p></blockquote>
 
 [^1]: gilt für Tree-Search-Variante; vollständig in Graph-Search-Variante bei endlichem Suchraum
 

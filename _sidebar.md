@@ -47,8 +47,8 @@
     - [NN04: Overfitting und Regularisierung](lecture/nn/nn04-overfitting.md)
     - [NN07: Training & Testing](lecture/nn/nn07-training-testing.md)
     - [NN08: Performanzanalyse](lecture/nn/nn08-testing.md)
-    - [NN11: RNN](lecture/nn/nn11-rnn.md)
-    - [NN12: Transformer](lecture/nn/nn12-transformer.md)
+    - [NN09: RNN](lecture/nn/nn09-rnn.md)
+    - [NN10: Transformer](lecture/nn/nn10-transformer.md)
 - **Praktikum/Übung**
   - [Übungsblatt: Constraints](homework/sheet-csp.md)
   - [Übungsblatt: Naive Bayes](homework/sheet-nb.md)
@@ -60,6 +60,7 @@
   - [Übungsblatt: Lineare / Logistische Regression & Gradientenabstieg](homework/sheet-nn-regression.md)
   - [Übungsblatt: Overfitting & MLP](homework/sheet-nn-mlp.md)
   - [Übungsblatt: Backpropagation](homework/sheet-nn-backprop.md)
+  - [Übungsblatt: Rekurrente Neuronale Netzwerke](homework/sheet-nn-rnn.md)
 - **Organisatorisches**
   - [Prüfung & Noten (TDU)](admin/exams-tdu.md)
   - [Prüfungsvorbereitung (HSBI)](admin/exams-hsbi.md)
