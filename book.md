@@ -7105,37 +7105,40 @@ wobei $g$ die Aktivierungsfunktion, $W_x$ und $W_y$ die Gewichtsmatrizen und $\m
 > [!TIP]
 >
 > <details open>
-> <summary><strong>🎦 Videos</strong></summary>
->
-> -   [NN10.1 - TODO](https://youtu.be/TODO)
-> -   [NN10.2 - TODO](https://youtu.be/TODO)
->
-> </details>
-
-> [!TIP]
->
-> <details open>
 > <summary><strong>🖇 Weitere Unterlagen</strong></summary>
 >
-> -   [NN10-Transformer.pdf](https://github.com/Artificial-Intelligence-HSBI-TDU/KI-Vorlesung/blob/master/lecture/nn/files/NN10-Transformer.pdf)
+> Vaswani et al. (2017): **Attention Is All You Need** (NIPS 2017) - [arXiv-Paper](https://arxiv.org/pdf/1706.03762)
 >
 > </details>
 
-##### Kurze Übersicht
+##### Der Transformer im Überblick
 
-###### TODO
+Lange Zeit dominierten rekurrente neuronale Netze (wie LSTMs) die maschinelle Sprachverarbeitung und Übersetzung. Da diese Modelle Texte Schritt für Schritt - Wort für Wort - verarbeiten, lassen sich die Berechnungen beim Training kaum parallelisieren, was besonders bei längeren Sätzen viel Zeit und Rechenleistung kostet.
 
-TODO
+###### Die Kernidee der Transformer
+
+Der **Transformer** ist eine neue Netzwerkarchitektur, die komplett auf schrittweise Rekurrenz und Faltungen (Convolutions) verzichtet und stattdessen **ausschließlich auf Attention-Mechanismen** setzt. Dadurch kann das Modell alle Wörter einer Eingabe direkt miteinander in Beziehung setzen, unabhängig davon, wie weit sie im Satz voneinander entfernt stehen.
+
+Der Transformer nutzt eine klassische **Encoder-Decoder-Struktur**, bei der der Encoder den Eingabetext verarbeitet und der Decoder daraus Schritt für Schritt die Ausgabe erzeugt.
+
+-   **Multi-Head Self-Attention:** Anstatt nur einen einzigen Fokus zu setzen, betrachtet das Modell den Text über mehrere parallele "Attention-Heads" gleichzeitig und erfasst so verschiedene grammatikalische und inhaltliche Zusammenhänge.
+-   **Positionskodierung (Positional Encoding):** Da alle Wörter gleichzeitig verarbeitet werden, fügt das Modell den Eingaben gezielt Positionsinformationen hinzu, damit die Wortreihenfolge erhalten bleibt.
+
+###### Die wichtigsten Ergebnisse
+
+-   **Neue Bestwerte in der Übersetzung:** Bei Standard-Benchmarks für Englisch-Deutsch und Englisch-Französisch übertraf der Transformer alle bisherigen Einzelmodelle - und bei Englisch-Deutsch sogar alle bisherigen Modell-Ensembles.
+-   **Deutlich schnelleres Training:** Dank der hohen Parallelisierbarkeit erreichte das große Modell den Bestwert für Englisch-Französisch nach nur **3,5 Tagen auf 8 GPUs** - zu einem Bruchteil der Trainingskosten früherer Spitzenmodelle. Eine kompaktere Basisversion erreichte bereits nach **12 Stunden** Training beste Ergebnisse.
+-   **Vielseitig übertragbar:** Auch bei anderen Aufgaben wie der grammatikalischen Satzanalyse (*English Constituency Parsing*) erzielte der Transformer ohne aufgabenspezifische Anpassungen sehr starke Ergebnisse.
 
 > [!NOTE]
 >
 > <details >
 > <summary><strong>✅ Lernziele</strong></summary>
 >
-> -   k2: TODO
-> -   k2: TODO
-> -   k3: TODO
-> -   k3: TODO
+> -   k2: das Funktionsprinzip des Attention-Mechanismus erklären und anhand von Grafiken mündlich erläutern.
+> -   k2: Beschreiben, wie die Attention-Scores berechnet werden.
+> -   k2: Das zentrale Problem benennen, das der Attention-Mechanismus löst.
+> -   k2: Den Zusammenhang zwischen Attention und Alignment erläutern. Hinweis: eine Query "schaut" auf die Values, i.e. "The Query attends to the values".
 >
 > </details>
 
@@ -8055,17 +8058,17 @@ Unless otherwise noted, this work is licensed under CC BY-SA 4.0.
 
 **Exceptions:**
 
--   ["Exp e.svg"](https://commons.wikimedia.org/wiki/File:Exp_e.svg) by Marcel Marnitz, reworked by [Georg-Johann](https://commons.wikimedia.org/wiki/User:Georg-Johann) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/Public_domain))
--   [Photo Evolution](https://unsplash.com/photos/aWDgqexSxA0) by [Johannes Plenio](https://unsplash.com/@jplenio) on Unsplash.com ([Unsplash License](https://unsplash.com/license))
--   [Turing Test version 3.png](https://commons.wikimedia.org/wiki/File:Turing_Test_version_3.png) by [Bilby](https://commons.wikimedia.org/wiki/User:Bilby) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
--   [Backgammon lg.png](https://commons.wikimedia.org/wiki/File:Backgammon_lg.png) by [Ptkfgs](https://commons.wikimedia.org/wiki/User:Ptkfgs) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
--   ["künstliche intelligenz"](https://pixabay.com/de/illustrations/k%c3%bcnstliche-intelligenz-netzwerk-3706562/) by [Gerd Altmann (geralt)](https://pixabay.com/de/users/geralt-9301/) on Pixabay.com ([Pixabay License](https://pixabay.com/de/service/license/))
--   ["Intelligenz"](https://de.wikipedia.org/wiki/Intelligenz) by [Cumtempore](https://de.wikipedia.org/wiki/Benutzer:Cumtempore) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Intelligenz?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
 -   [MapGermanyGraph.svg](https://commons.wikimedia.org/wiki/File:MapGermanyGraph.svg) by [Regnaron](https://de.wikipedia.org/wiki/Benutzer:Regnaron) and [Jahobr](https://commons.wikimedia.org/wiki/User:Jahobr) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
+-   [Turing Test version 3.png](https://commons.wikimedia.org/wiki/File:Turing_Test_version_3.png) by [Bilby](https://commons.wikimedia.org/wiki/User:Bilby) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
 -   ["Kognition"](https://de.wikipedia.org/wiki/Kognition) by [Arbraxan](https://de.wikipedia.org/wiki/User:Arbraxan) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Kognition?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
+-   [Backgammon lg.png](https://commons.wikimedia.org/wiki/File:Backgammon_lg.png) by [Ptkfgs](https://commons.wikimedia.org/wiki/User:Ptkfgs) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/en:public_domain))
+-   ["Exp e.svg"](https://commons.wikimedia.org/wiki/File:Exp_e.svg) by Marcel Marnitz, reworked by [Georg-Johann](https://commons.wikimedia.org/wiki/User:Georg-Johann) on Wikimedia Commons ([Public Domain](https://en.wikipedia.org/wiki/Public_domain))
+-   ["Intelligenz"](https://de.wikipedia.org/wiki/Intelligenz) by [Cumtempore](https://de.wikipedia.org/wiki/Benutzer:Cumtempore) and [others](https://xtools.wmflabs.org/articleinfo-authorship/de.wikipedia.org/Intelligenz?uselang=de) on Wikipedia ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode))
 -   [AvB - RoboCup 2013 - Eindhoven](https://www.flickr.com/photos/80267257@N05/10151827605) by [RoboCup2013](https://www.flickr.com/photos/80267257@N05) on Flickr.com ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/?ref=ccsearch&atype=rich))
+-   ["künstliche intelligenz"](https://pixabay.com/de/illustrations/k%c3%bcnstliche-intelligenz-netzwerk-3706562/) by [Gerd Altmann (geralt)](https://pixabay.com/de/users/geralt-9301/) on Pixabay.com ([Pixabay License](https://pixabay.com/de/service/license/))
+-   [Photo Evolution](https://unsplash.com/photos/aWDgqexSxA0) by [Johannes Plenio](https://unsplash.com/@jplenio) on Unsplash.com ([Unsplash License](https://unsplash.com/license))
 
-<blockquote><p><sup><sub><strong>Last modified:</strong> 883a375 2026-12-09 markdown: reformat tables<br></sub></sup></p></blockquote>
+<blockquote><p><sup><sub><strong>Last modified:</strong> 4a0f525 2026-12-11 nn: add transformer (#536)<br></sub></sup></p></blockquote>
 
 [^1]: gilt für Tree-Search-Variante; vollständig in Graph-Search-Variante bei endlichem Suchraum
 
